@@ -2,7 +2,7 @@
 
 ***
  
-##### Tested with Python 2.7.12 & Linux 4.10.0-37-generic x86_64
+##### Tested with Python 2.7.12 & Linux 4.10.0-37-generic x86_64 & R i386 3.4.3 (32-bit)
 - Get [CrowdNav](https://github.com/Starofall/CrowdNav) & install required dependencies
     - [Resource to install setuptools](https://packaging.python.org/tutorials/installing-packages)
     - [Resource to install SUMO for Linux](http://sumo.dlr.de/wiki/Installing/Linux_Build) 
@@ -11,7 +11,9 @@
 
 - Run [CrowdNav](https://github.com/Starofall/CrowdNav) and start simulation
 
-- Get [ElasticSearch 5.6.3](https://artifacts.elastic.co/downloads/elasticsearch/elasticsearch-5.6.3.tar.gz) and [follow these instructions](https://www.digitalocean.com/community/tutorials/how-to-install-and-configure-elasticsearch-on-ubuntu-16-04) according to ElasticSearch 5.6.3. Installation can be verified to send a GET request to `http://localhost:9200/`
+- Get [ElasticSearch 5.6.3](https://artifacts.elastic.co/downloads/elasticsearch/elasticsearch-5.6.3.tar.gz) and [follow these instructions](https://www.digitalocean.com/community/tutorials/how-to-install-and-configure-elasticsearch-on-ubuntu-16-04) according to ElasticSearch 5.6.3. Installation can be verified by sending a GET request to `http://localhost:9200/`
+
+- Get [R](https://www.r-project.org/). See [this tutorial](https://www.digitalocean.com/community/tutorials/how-to-install-r-on-ubuntu-16-04-2) for linux installation. 
 
 - Get [OEDA](https://github.com/Starofall/OEDA) 
 - In `OEDA/Backend` folder:
