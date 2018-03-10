@@ -1,6 +1,3 @@
-## Step-by-step instructions to use OEDA
-
-***
 ### Register & Login as a User
 - In the landing page, register yourself as a user by providing a username & password. Using this information login to the system after registration. Make sure ElasticSearch is running on the provided host & port in `OEDA/Backend/oeda/databases/user_db_config.json`
 
