@@ -16,27 +16,36 @@
 
 - Download [ElasticSearch 5.6.3](https://artifacts.elastic.co/downloads/elasticsearch/elasticsearch-5.6.3.tar.gz) and [follow these instructions](https://www.digitalocean.com/community/tutorials/how-to-install-and-configure-elasticsearch-on-ubuntu-16-04) according to ElasticSearch 5.6.3. Installation can be verified by sending a GET request to (or navigating via browser) `http://localhost:9200/`
 
-- Download [R](https://www.r-project.org/). Make sure that architecture of Python and R are same, i.e. 32-bit & 32-bit or 64-bit & 64-bit. 
+- Download [R](https://www.r-project.org/). 
     - For **Linux** see [this tutorial](https://www.digitalocean.com/community/tutorials/how-to-install-r-on-ubuntu-16-04-2).
     - For **Windows**: 
         * extend PATH variable with R's home. See [these instructions](https://cran.r-project.org/bin/windows/base/). [This](https://stackoverflow.com/questions/38712831/changing-path-in-environmental-variables-for-r-in-windows) and [this](https://stackoverflow.com/questions/24414540/rpy2-error-wac-a-mole-r-user-not-defined) might also be helpful.
-- Instructions to install libraries for **Windows**: (as they are around 80 MBs in total, we have not included them in the repository). They will be installed by `pip` for **Linux** automatically in the next steps.
-    - Download following wheels and install them by running `pip install wheel_name.whl`
-        * [numpy‑1.13.3+mkl‑cp27‑cp27m](https://www.lfd.uci.edu/~gohlke/pythonlibs/#numpy) Most libraries depend on this, so install this first.
-        * [scipy‑1.0.0‑cp27‑cp27m](https://www.lfd.uci.edu/~gohlke/pythonlibs/#scipy)
-        * [scikit_learn‑0.19.1‑cp27‑cp27m](https://www.lfd.uci.edu/~gohlke/pythonlibs/#scikit_learn)
-        * [matplotlib‑2.2.0‑cp27‑cp27m](https://www.lfd.uci.edu/~gohlke/pythonlibs/#matplotlib)
-        * [rpy2‑2.7.8‑cp27‑none](https://www.lfd.uci.edu/~gohlke/pythonlibs/#rpy2)
 
 - Download [OEDA](https://github.com/alinaciuysal/OEDA) 
+- In `OEDA/R` folder:
+    - Run `RScript install_packages.R`
+    - Run `RScript start_R_server.R` (make sure `localhost:8004` is not being used before running)
 - In `OEDA/Backend` folder:
+    - Instructions to install libraries for **Windows**: (as they are around 80 MBs in total, we have not included them in the repository).
+        - Download following wheels and install them by running `pip install wheel_name.whl`
+            * [numpy‑1.13.3+mkl‑cp27‑cp27m](https://www.lfd.uci.edu/~gohlke/pythonlibs/#numpy) Most libraries depend on this, so install this first.
+            * [scipy‑1.0.0‑cp27‑cp27m](https://www.lfd.uci.edu/~gohlke/pythonlibs/#scipy)
+            * [scikit_learn‑0.19.1‑cp27‑cp27m](https://www.lfd.uci.edu/~gohlke/pythonlibs/#scikit_learn)
+            * [matplotlib‑2.2.0‑cp27‑cp27m](https://www.lfd.uci.edu/~gohlke/pythonlibs/#matplotlib)
+            * [rpy2‑2.7.8‑cp27‑none](https://www.lfd.uci.edu/~gohlke/pythonlibs/#rpy2)
     - Run `python setup.py install`
     - Change `user_db_config.json` according to your specifications (database host, port) by using `user_db_config.json.template` located in `/oeda/databases`
     - Change `experiment_db_config.json` if you would like to insert experiment data to an index instead of `rtx`
     - Run `npm install -g nodemon` 
     - Run `nodemon server.py`
+    
 
 - In `OEDA/Frontend` folder:
     - Run `npm install -g @angular/cli` 
     - Run `npm install`
     - Run `serve.sh` for Linux or `serve.bat` for Windows and navigate to `localhost:4200`
+
+## Running via Docker
+
+***
+Under development
