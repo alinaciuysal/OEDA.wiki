@@ -27,6 +27,7 @@
     - Run `RScript start_R_server.R` (make sure `localhost:8004` is not being used before running)
 - In `OEDA/Backend` folder:
     - Instructions to install libraries for **Windows**: (as they are around 80 MBs in total, we have not included them in the repository), [also see](https://stackoverflow.com/questions/38608698/error-with-pip-install-scikit-image/38618044#38618044) and [C++ compiler for Windows](https://www.microsoft.com/en-us/download/details.aspx?id=44266)
+        - Install [pip](https://pip.pypa.io/en/stable/installing/) and run `pip install Tempita`
         - Download following wheels and install them by running `pip install wheel_name.whl`
             * [numpy‑1.13.3+mkl‑cp27‑cp27m](https://www.lfd.uci.edu/~gohlke/pythonlibs/#numpy) Most libraries depend on this, so install this first.
             * [scipy‑1.0.0‑cp27‑cp27m](https://www.lfd.uci.edu/~gohlke/pythonlibs/#scipy)
