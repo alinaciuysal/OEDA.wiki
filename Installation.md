@@ -9,7 +9,7 @@
 - Download [SUMO](http://sumo.dlr.de/wiki/Downloads) & install required dependencies
 - Download oeda branch of [CrowdNav](https://github.com/alinaciuysal/CrowdNav/tree/oeda) & install required dependencies
     - [Resource to install setuptools](https://packaging.python.org/tutorials/installing-packages)
-- Download and install [ElasticSearch 5.6.3](https://artifacts.elastic.co/downloads/elasticsearch/elasticsearch-5.6.3.tar.gz) and [follow these instructions](https://www.digitalocean.com/community/tutorials/how-to-install-and-configure-elasticsearch-on-ubuntu-16-04) according to ElasticSearch 5.6.3. Installation can be verified by sending a GET request to (or navigating via web browser) `http://localhost:9200/`
+- Download and install [ElasticSearch 6.2.4](https://artifacts.elastic.co/downloads/elasticsearch/elasticsearch-6.2.4.tar.gz) and [follow these instructions](https://www.digitalocean.com/community/tutorials/how-to-install-and-configure-elasticsearch-on-ubuntu-16-04) according to ElasticSearch 6.2.4. Installation can be verified by sending a GET request to (or navigating via web browser) `http://localhost:9200/`
 - Download and install [R](https://www.r-project.org/). 
     - For **Linux** see [this tutorial](https://www.digitalocean.com/community/tutorials/how-to-install-r-on-ubuntu-16-04-
 - Download and install [Node.js](https://nodejs.org/en/download/)
@@ -39,7 +39,7 @@
 
     - Run `python setup.py install`
     - Change `user_db_config.json` according to your specifications (database host, port) by using `user_db_config.json.template` located in `/oeda/databases`
-    - Change `experiment_db_config.json` if you would like to insert experiment data to another index
+    - Change `experiment_db_config.json` if you would like to insert experiment data to another host/port
     - Run `python server.py`
     
 - In `OEDA/Frontend` folder:
