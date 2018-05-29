@@ -11,7 +11,7 @@
     - [Resource to install setuptools](https://packaging.python.org/tutorials/installing-packages)
 - Download and install [ElasticSearch 6.2.4](https://artifacts.elastic.co/downloads/elasticsearch/elasticsearch-6.2.4.tar.gz) and [follow these instructions](https://www.digitalocean.com/community/tutorials/how-to-install-and-configure-elasticsearch-on-ubuntu-16-04) according to ElasticSearch 6.2.4. Installation can be verified by sending a GET request to (or navigating via web browser) `http://localhost:9200/`
 - Download and install [R](https://www.r-project.org/). 
-    - For **Linux** see [this tutorial](https://www.digitalocean.com/community/tutorials/how-to-install-r-on-ubuntu-16-04-
+    - For **Linux** see [this tutorial](https://www.digitalocean.com/community/tutorials/how-to-install-r-on-ubuntu-16-04-2)
 - Download and install [Node.js](https://nodejs.org/en/download/)
 - Run [Zookeeper & Kafka](https://kafka.apache.org/quickstart#quickstart_startserver)
     - Create a host entry by adding `127.0.0.1 Kafka` to `/etc/hosts` file
