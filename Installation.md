@@ -20,6 +20,7 @@
 2).
     - For **Windows**: 
         * extend PATH variable with R's home. See [these instructions](https://cran.r-project.org/bin/windows/base/). [This](https://stackoverflow.com/questions/38712831/changing-path-in-environmental-variables-for-r-in-windows) and [this](https://stackoverflow.com/questions/24414540/rpy2-error-wac-a-mole-r-user-not-defined) might also be helpful.
+        * [Could not load the Visual C++ component fix](https://stackoverflow.com/questions/21658832/npm-install-error-msb3428-could-not-load-the-visual-c-component-vcbuild-ex)
 
 - Download [OEDA](https://github.com/alinaciuysal/OEDA) 
 - In `OEDA/R` folder:
