@@ -14,8 +14,8 @@
 - Provide a name for the experiment
 - Select the data type to be considered
 - Add at least one `Changeable Variable` to the experiment
-- Provide parameters for `Changeable Variable(s)`
-- Select and provide parameters for an `Execution Strategy`
+- Provide required parameters for `Changeable Variable(s)`
+- Provide required parameters for other fields of experiment
 - Press `Create Experiment` button on top-right
 - Upon successful creation of experiment, you will be redirected to `Experiments` page
 
