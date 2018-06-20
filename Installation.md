@@ -42,6 +42,7 @@
     - Change `user_db_config.json` according to your specifications (database host, port) by using `user_db_config.json.template` located in `/oeda/databases`
     - Change `experiment_db_config.json` if you would like to insert experiment data to another host/port
     - Run `python server.py`
+    - In another terminal, navigate to `tests/http-test-server` and run `node app.js`. Make sure 3003 port is not being used beforehand.
     
 - In `OEDA/Frontend` folder:
     - Run `npm install -g @angular/cli` 
