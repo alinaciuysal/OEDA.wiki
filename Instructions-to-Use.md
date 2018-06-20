@@ -1,5 +1,8 @@
+### Online Manual
+- [It can be found here](https://youtu.be/JfgcnUO_o8g)
+
 ### Register & Login as a User
-- In the landing page, register yourself as a user by providing a username & password. Using this information login to the system after registration. Make sure ElasticSearch is running on the provided host & port in `OEDA/Backend/oeda/databases/user_db_config.json`
+- In the landing page, register yourself as a user by providing a username & password. Use this information to login to the system. Make sure ElasticSearch is running on the provided host & port in `OEDA/Backend/oeda/databases/user_db_config.json`
 
 ### Create a Target System
 - Navigate to `Target Systems` section and press `Create Target System` button
@@ -20,4 +23,4 @@
 - Navigate to `Experiments` section using the dashboard
 - Press `Results` button to examine a newly-created experiment. Please wait for target system to be active and provide data. Plots will be updated in real-time.
 - You can also see results of a successfully-completed experiment by pressing `Results` button in `Experiments` section.
-- Different stages of experiment and different scales can be selected independently. Respective charts will be drawn upon these selections. 
+- Different steps and stages of experiment can be selected independently (if there are any). Respective charts will be drawn upon these selections. 
