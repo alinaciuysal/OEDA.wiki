@@ -1,8 +1,12 @@
-## - Instructions & images in this page are specific for [**ecsa18** branch of this project](https://github.com/alinaciuysal/OEDA/tree/ecsa18)
+This page shows how one can use OEDA to optimize CrowdNav, a complex traffic navigation scenario. 
 
-## - Download and install **oeda** branch of [CrowdNav](https://github.com/alinaciuysal/CrowdNav/tree/oeda)
+The results of this evaluation have been published on a [separate research paper](http://www4.in.tum.de/~gerostat/pubs/2018-Gerostathopoulos-SEAMS18.pdf)--for more details you can either read the paper or check directly the [online Appendix](https://github.com/Starofall/RTX/tree/seams18) accompanying the paper.
 
-## - Steps
+In the rest of this page, we will explain how to use OEDA on performing experiments for optimizing CrowdNav.
+
+## Preliminaries 
+* Download and install OEDA from GitHub (ecsa18 barnch): https://github.com/alinaciuysal/OEDA/tree/ecsa18
+* Download and install CrowdNav from GitHub (oeda branch): https://github.com/alinaciuysal/CrowdNav/tree/oeda
 
 ### 1) Navigate to Target Systems section and click 'Create Target System' button
 ![](https://github.com/alinaciuysal/OEDA/blob/master/Media/create_target_system.PNG)
