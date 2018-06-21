@@ -1,4 +1,4 @@
-## - Download and install [CrowdNav](https://github.com/alinaciuysal/CrowdNav/tree/oeda)
+## - Download and install **oeda** branch of [CrowdNav](https://github.com/alinaciuysal/CrowdNav/tree/oeda)
 
 ## - Steps
 
