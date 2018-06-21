@@ -1,1 +1,0 @@
-![](https://github.com/alinaciuysal/OEDA/blob/master/Media/Class%20Diagram.png)
