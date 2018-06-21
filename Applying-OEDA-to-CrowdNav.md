@@ -5,8 +5,8 @@ The results of this evaluation have been published on a [separate research paper
 In the rest of this page, we will explain how to use OEDA on performing experiments for optimizing CrowdNav.
 
 ## Preliminaries 
-* Download and install OEDA from GitHub (ecsa18 barnch): https://github.com/alinaciuysal/OEDA/tree/ecsa18
-* Download and install CrowdNav from GitHub (oeda branch): https://github.com/alinaciuysal/CrowdNav/tree/oeda
+* Download and install OEDA from [ecsa18 branch](https://github.com/alinaciuysal/OEDA/tree/ecsa18)
+* Download and install CrowdNav from [oeda branch](https://github.com/alinaciuysal/CrowdNav/tree/oeda)
 
 ### 1) Navigate to Target Systems section and click 'Create Target System' button
 ![](https://github.com/alinaciuysal/OEDA/blob/master/Media/create_target_system.PNG)
