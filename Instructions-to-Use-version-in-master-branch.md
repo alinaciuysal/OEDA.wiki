@@ -1,6 +1,3 @@
-### Online Manual
-- [It can be found here](https://youtu.be/JfgcnUO_o8g)
-
 ### Register & Login as a User
 - In the landing page, register yourself as a user by providing a username & password. Use this information to login to the system. Make sure ElasticSearch is running on the provided host & port in `OEDA/Backend/oeda/databases/user_db_config.json`
 
