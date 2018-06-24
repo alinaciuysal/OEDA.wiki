@@ -67,7 +67,7 @@ In the rest of this page, we will explain how to use OEDA on performing experime
 
 ### ![](https://github.com/alinaciuysal/OEDA/blob/master/Media/running_experiment_results.png)
 * In this page, you can see current status of experiment, its steps, scatter plots and histograms of respective stages. These are updated in real-time.
-* After some time new step(s) and data points will be retrieved and you will be able to see ANOVA result by clicking 'Show ANOVA results' button.
+* After some time new step(s) and data points will be retrieved and you will be able to see ANOVA result by clicking 'Show ANOVA Details' button.
 * If ANOVA cannot find significant interactions between changeable variables, then experiment will be terminated.
 * If ANOVA can find significant interactions, it will select the most significant interaction(s) based on values defined while creating the experiment.
 * Then it will perform optimization run(s) and you will be able to see respective results.
