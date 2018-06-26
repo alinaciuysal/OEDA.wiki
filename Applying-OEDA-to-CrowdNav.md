@@ -21,6 +21,8 @@ In the rest of this page, we will explain how to use OEDA on performing experime
 ### ![](https://github.com/alinaciuysal/OEDA/blob/master/Media/selection_of_changeable_variables.PNG)
 * Add at least one data type and changeable variable
 * Click 'Use Configuration' button
+* Changeable variables are explained here [[1]](http://www4.in.tum.de/~gerostat/pubs/2018-Gerostathopoulos-SEAMS18.pdf)
+### ![](https://github.com/alinaciuysal/OEDA/blob/ecsa18/Media/crowdnav_table.PNG)
 ---
 
 
