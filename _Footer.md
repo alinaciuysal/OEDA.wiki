@@ -1,0 +1,2 @@
+### References
+[[1]](http://www4.in.tum.de/~gerostat/pubs/2018-Gerostathopoulos-SEAMS18.pdf) Gerostathopoulos, Ilias, Christian Prehofer, and Tomas Bures. "Adapting a System with Noisy Outputs with Statistical Guarantees." Proc. of SEAMS 2018, to appear (2018)
