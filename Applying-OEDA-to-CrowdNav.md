@@ -69,9 +69,13 @@ In the rest of this page, we will explain how to use OEDA on performing experime
 
 ### ![](https://github.com/alinaciuysal/OEDA/blob/master/Media/running_experiment_results.png)
 * In this page, you can see current status of experiment, its steps, scatter plots and histograms of respective stages. These are updated in real-time.
+
+### ![](https://github.com/alinaciuysal/OEDA/blob/master/Media/anova.png)
 * After some time new step(s) and data points will be retrieved and you will be able to see ANOVA result by clicking 'Show ANOVA Details' button.
 * If ANOVA cannot find significant interactions between changeable variables, then experiment will be terminated.
 * If ANOVA can find significant interactions, it will select the most significant interaction(s) based on values defined while creating the experiment.
 * Then it will perform optimization run(s) and you will be able to see respective results.
 * It will perform another experiment based on optimized configuration, which is the result of previous Bayesian optimization step, and default configuration of target system.
+
+### ![](https://github.com/alinaciuysal/OEDA/blob/master/Media/t-test.png)
 * At the end, t-test will be performed to check statistical significance based on p-value and effect size of data points obtained during the last two experiments, where best and default configuration of target system have been used, respectively.
