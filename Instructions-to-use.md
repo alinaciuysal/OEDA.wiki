@@ -16,8 +16,10 @@
 - Press `Create Experiment` button on top-right
 - Upon successful creation of experiment, you will be redirected to `Experiments` page
 
-### Examine Experiment Results
-- Navigate to `Experiments` section using the dashboard
+### Examine Results of a Running Experiment
+- Navigate to `Experiments` section using the dashboard just after creating the experiment
 - Press `Results` button to examine a newly-created experiment. Please wait for target system to be active and provide data. Plots will be updated in real-time.
-- You can also see results of a successfully-completed experiment by pressing `Results` button in `Experiments` section.
-- Different steps and stages of experiment can be selected independently (if there are any). Respective charts will be drawn upon these selections. 
+
+### Examine Results of a Successful Experiment
+- After experiment is ended successfully, you will be redirected to `Successful Experiment Results` page
+- In this page you can also see results of statistical tests and some additional plots
