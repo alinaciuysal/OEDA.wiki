@@ -24,10 +24,8 @@
     * Follow these [instructions](https://www.digitalocean.com/community/tutorials/how-to-install-r-on-ubuntu-16-04-2),
 
 #### Installing OEDA
-- Download [master](https://github.com/alinaciuysal/OEDA) or [ecsa18](https://github.com/alinaciuysal/OEDA/tree/ecsa18) branch of OEDA
-- In `OEDA/R` folder:
-    - Run `RScript install_packages.R`
-    - Run `RScript start_R_server.R` (make sure `localhost:8004` is not being used before running)
+- Download [master](https://github.com/alinaciuysal/OEDA) branch of OEDA
+- Download and follow instructions in https://github.com/alinaciuysal/mlrMBO-API/
 - In `OEDA/Backend` folder:
     - Download and install following libraries if your OS is **Windows**: (as they are around 80 MBs in total, we have not included them in the repository), [also see](https://stackoverflow.com/questions/38608698/error-with-pip-install-scikit-image/38618044#38618044) and [C++ compiler for Windows](https://www.microsoft.com/en-us/download/details.aspx?id=44266)
         - Install [pip](https://pip.pypa.io/en/stable/installing/) and run `pip install Tempita`
